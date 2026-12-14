@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clinical Operations &amp; Readmission Analysis</title>
+<style>
+  :root {
+    --bg: #0f172a; --panel: #1e293b; --text: #e2e8f0; --muted: #94a3b8;
+    --accent: #38bdf8; --accent2: #22c55e; --accent3: #f59e0b; --accent4: #f43f5e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font-family: "Segoe UI", system-ui, sans-serif; }
+  header { padding: 28px 32px 8px; }
+  h1 { margin: 0 0 4px; font-size: 24px; }
+  header p { margin: 0; color: var(--muted); font-size: 13px; }
+  .kpis { display: flex; flex-wrap: wrap; gap: 16px; padding: 20px 32px; }
+  .kpi { background: var(--panel); border-radius: 10px; padding: 16px 22px; min-width: 160px;
+         border-left: 4px solid var(--accent); }
+  .kpi .v { font-size: 26px; font-weight: 700; }
+  .kpi .l { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+          gap: 16px; padding: 0 32px 32px; }
+  .panel { background: var(--panel); border-radius: 10px; padding: 18px 20px; }
+  .panel h2 { margin: 0 0 14px; font-size: 14px; font-weight: 600; color: var(--muted);
+              text-transform: uppercase; letter-spacing: .04em; }
+  .row { display: grid; grid-template-columns: 120px 1fr 64px; align-items: center;
+         gap: 10px; margin: 8px 0; font-size: 13px; }
+  .row .lab { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row .bar { height: 14px; border-radius: 4px; background: var(--accent); min-width: 2px; }
+  .row .val { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .row.alt .bar { background: var(--accent2); }
+  footer { color: var(--muted); font-size: 12px; padding: 0 32px 32px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Clinical Operations &amp; Readmission Analysis</h1>
+  <p>Synthetic EHR data &middot; Synthea &middot; 1,140 patients &middot; PostgreSQL 19</p>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<section class="grid">
+  <div class="panel"><h2>Encounters by care setting</h2><div id="enc_class"></div></div>
+  <div class="panel"><h2>Average claim cost by setting (USD)</h2><div id="cost_class"></div></div>
+  <div class="panel"><h2>Latest BMI category</h2><div id="bmi"></div></div>
+  <div class="panel"><h2>Latest HbA1c category</h2><div id="a1c"></div></div>
+  <div class="panel"><h2>Medication burden (distinct drugs)</h2><div id="meds"></div></div>
+  <div class="panel"><h2>Top recorded conditions (patients)</h2><div id="conds"></div></div>
+</section>
+
+<footer>
+  Readmission = next inpatient stay starting within 30 days of discharge.
+  Synthetic data only &mdash; not real patients.
+</footer>
+
+<script>
+const DATA = {
+  "encounters_by_class": [{"label":"ambulatory","value":34206},{"label":"wellness","value":14155},{"label":"outpatient","value":8147},{"label":"urgentcare","value":2906},{"label":"emergency","value":2465},{"label":"inpatient","value":1043},{"label":"home","value":334},{"label":"snf","value":178},{"label":"hospice","value":150},{"label":"virtual","value":136}],
+  "cost_by_class": [{"label":"inpatient","value":23911.66},{"label":"snf","value":15242.32},{"label":"hospice","value":11649.10},{"label":"ambulatory","value":2856.66},{"label":"emergency","value":2491.60},{"label":"outpatient","value":1236.41},{"label":"urgentcare","value":936.00},{"label":"wellness","value":816.79},{"label":"home","value":652.41},{"label":"virtual","value":619.83}],
+  "bmi": [{"label":"normal","value":168},{"label":"obese","value":237},{"label":"overweight","value":594},{"label":"underweight","value":115}],
+  "a1c": [{"label":"diabetes range","value":25},{"label":"normal","value":113},{"label":"prediabetes","value":342}],
+  "med_buckets": [{"label":"0-1","value":57},{"label":"10+","value":227},{"label":"2-4","value":354},{"label":"5-9","value":478}],
+  "top_conditions": [{"label":"Medication review due","value":1140},{"label":"Gingivitis","value":940},{"label":"Stress","value":896},{"label":"Full-time employment","value":892},{"label":"Viral sinusitis","value":736},{"label":"Part-time employment","value":722},{"label":"Limited social contact","value":589},{"label":"Social isolation","value":579}]
+};
+
+const KPIS = [
+  { v: "1,140", l: "Patients" },
+  { v: "63,720", l: "Encounters" },
+  { v: "1,043", l: "Inpatient discharges" },
+  { v: "17.6%", l: "30-day readmission rate" },
+  { v: "184", l: "Readmissions" }
+];
+
+function fmt(n) {
+  return n >= 1000 ? n.toLocaleString("en-US") : (Math.round(n * 100) / 100).toLocaleString("en-US");
+}
+
+function renderBars(id, rows, alt) {
+  const el = document.getElementById(id);
+  const max = Math.max(...rows.map(r => r.value));
+  el.innerHTML = rows.map(r =>
+    `<div class="row ${alt ? "alt" : ""}">
+       <span class="lab" title="${r.label}">${r.label}</span>
+       <span class="bar" style="width:${Math.max(2, 100 * r.value / max)}%"></span>
+       <span class="val">${fmt(r.value)}</span>
+     </div>`).join("");
+}
+
+document.getElementById("kpis").innerHTML = KPIS.map(k =>
+  `<div class="kpi"><div class="v">${k.v}</div><div class="l">${k.l}</div></div>`).join("");
+
+renderBars("enc_class", DATA.encounters_by_class);
+renderBars("cost_class", DATA.cost_by_class, true);
+renderBars("bmi", DATA.bmi);
+renderBars("a1c", DATA.a1c, true);
+renderBars("meds", DATA.med_buckets);
+renderBars("conds", DATA.top_conditions, true);
+</script>
+</body>
+</html>

@@ -1,0 +1,1365 @@
+ age_band | gender | patients 
+----------+--------+----------
+ 0-17     | F      |      102
+ 0-17     | M      |      126
+ 18-39    | F      |      151
+ 18-39    | M      |      152
+ 40-64    | F      |      189
+ 40-64    | M      |      208
+ 65+      | F      |      116
+ 65+      | M      |       96
+(8 rows)
+
+ year | encounterclass | encounters | total_claim_cost 
+------+----------------+------------+------------------
+ 1922 | ambulatory     |          2 |           171.10
+ 1924 | inpatient      |          1 |            87.71
+ 1928 | ambulatory     |          1 |            85.55
+ 1928 | emergency      |          1 |           146.18
+ 1929 | ambulatory     |          1 |            92.93
+ 1929 | emergency      |          1 |           146.18
+ 1932 | wellness       |          1 |           136.80
+ 1933 | wellness       |          1 |           136.80
+ 1934 | outpatient     |          1 |            85.55
+ 1934 | wellness       |          1 |           136.80
+ 1935 | emergency      |          1 |           146.18
+ 1935 | wellness       |          8 |          1094.40
+ 1936 | emergency      |          1 |           146.18
+ 1936 | outpatient     |          1 |            85.55
+ 1936 | wellness       |          3 |           410.40
+ 1937 | wellness       |          3 |           410.40
+ 1938 | ambulatory     |          1 |            92.93
+ 1939 | inpatient      |          1 |            87.71
+ 1939 | wellness       |         13 |          1778.40
+ 1940 | ambulatory     |          4 |           456.26
+ 1940 | inpatient      |          1 |            87.71
+ 1940 | wellness       |          4 |           681.28
+ 1941 | wellness       |          2 |           273.60
+ 1942 | urgentcare     |          1 |           142.58
+ 1942 | wellness       |          2 |           273.60
+ 1943 | inpatient      |          1 |            87.71
+ 1943 | outpatient     |          1 |            85.55
+ 1943 | wellness       |          9 |          2174.29
+ 1944 | ambulatory     |          3 |           264.03
+ 1944 | outpatient     |          1 |            85.55
+ 1944 | wellness       |         11 |          1783.88
+ 1945 | ambulatory     |          4 |          3857.81
+ 1945 | emergency      |          1 |           146.18
+ 1945 | outpatient     |          4 |          1640.58
+ 1945 | urgentcare     |          1 |           691.02
+ 1945 | wellness       |         10 |          3253.52
+ 1946 | emergency      |          2 |          4553.26
+ 1946 | hospice        |          1 |         11353.93
+ 1946 | inpatient      |          1 |           146.18
+ 1946 | snf            |          1 |         56105.79
+ 1946 | wellness       |         14 |          4144.32
+ 1947 | wellness       |          1 |           518.21
+ 1948 | ambulatory     |          3 |          4146.63
+ 1948 | emergency      |          1 |         11364.57
+ 1948 | inpatient      |          2 |           191.78
+ 1948 | wellness       |          3 |          1338.52
+ 1949 | ambulatory     |          2 |           228.13
+ 1949 | emergency      |          1 |            87.71
+ 1949 | hospice        |          1 |         11353.93
+ 1949 | urgentcare     |          2 |           285.16
+ 1949 | wellness       |          7 |          1843.22
+ 1950 | ambulatory     |          8 |           684.40
+ 1950 | emergency      |          1 |          5903.40
+ 1950 | outpatient     |          3 |          1218.72
+ 1950 | wellness       |          5 |          1031.39
+ 1951 | ambulatory     |          2 |           228.13
+ 1951 | emergency      |          1 |            87.71
+ 1951 | inpatient      |          1 |           123.95
+ 1951 | wellness       |          5 |           820.00
+ 1952 | ambulatory     |          5 |          2346.00
+ 1952 | emergency      |          2 |           233.89
+ 1952 | wellness       |          9 |          1661.01
+ 1953 | ambulatory     |          3 |           264.03
+ 1953 | emergency      |          1 |          4407.08
+ 1953 | wellness       |          4 |          2330.81
+ 1954 | ambulatory     |          5 |           598.84
+ 1954 | hospice        |          1 |         11353.93
+ 1954 | wellness       |          5 |           758.58
+ 1955 | ambulatory     |          9 |          3804.51
+ 1955 | inpatient      |          1 |           146.18
+ 1955 | wellness       |          5 |          1616.02
+ 1956 | ambulatory     |          6 |          5266.08
+ 1956 | inpatient      |          1 |           114.89
+ 1956 | wellness       |          3 |          2779.66
+ 1957 | ambulatory     |          3 |          1120.14
+ 1957 | inpatient      |          1 |            87.71
+ 1957 | wellness       |          4 |          1336.86
+ 1958 | ambulatory     |         10 |          3897.44
+ 1958 | wellness       |          5 |          2283.76
+ 1959 | ambulatory     |          9 |          3789.75
+ 1959 | inpatient      |          1 |            87.71
+ 1959 | outpatient     |          1 |          5582.76
+ 1959 | urgentcare     |          1 |          4137.09
+ 1959 | wellness       |         10 |          7161.37
+ 1960 | ambulatory     |          4 |           342.20
+ 1960 | inpatient      |          1 |            87.71
+ 1960 | outpatient     |          1 |            85.55
+ 1960 | urgentcare     |          1 |           142.58
+ 1960 | wellness       |         20 |          9758.45
+ 1961 | ambulatory     |         19 |         10806.29
+ 1961 | inpatient      |          1 |           146.18
+ 1961 | outpatient     |          1 |          4005.48
+ 1961 | wellness       |         30 |         13299.94
+ 1962 | ambulatory     |         21 |          5369.40
+ 1962 | emergency      |          1 |           146.18
+ 1962 | wellness       |         23 |         10061.99
+ 1963 | ambulatory     |         17 |         20245.43
+ 1963 | emergency      |          2 |          1155.16
+ 1963 | hospice        |          1 |          8334.13
+ 1963 | inpatient      |          2 |          1096.69
+ 1963 | urgentcare     |          3 |           504.98
+ 1963 | wellness       |         30 |         15149.51
+ 1964 | ambulatory     |         17 |          6817.00
+ 1964 | emergency      |          1 |           146.18
+ 1964 | outpatient     |          1 |            85.55
+ 1964 | wellness       |         11 |          2719.30
+ 1965 | ambulatory     |         12 |         20973.55
+ 1965 | emergency      |          1 |           713.58
+ 1965 | outpatient     |          3 |           688.05
+ 1965 | urgentcare     |          3 |          1492.24
+ 1965 | wellness       |         27 |          8963.69
+ 1966 | ambulatory     |         20 |         11380.27
+ 1966 | emergency      |          2 |          1155.16
+ 1966 | outpatient     |          1 |            85.55
+ 1966 | snf            |          1 |          7876.12
+ 1966 | wellness       |         26 |          5957.13
+ 1967 | ambulatory     |         22 |         57000.29
+ 1967 | emergency      |          3 |          5515.03
+ 1967 | inpatient      |          1 |            87.71
+ 1967 | outpatient     |          1 |            92.35
+ 1967 | urgentcare     |          2 |          1992.91
+ 1967 | wellness       |         34 |         12576.06
+ 1968 | ambulatory     |         17 |         25223.84
+ 1968 | emergency      |          3 |          1242.87
+ 1968 | inpatient      |          3 |         10998.19
+ 1968 | outpatient     |          2 |           184.70
+ 1968 | urgentcare     |          2 |           772.86
+ 1968 | wellness       |         22 |          7510.45
+ 1969 | ambulatory     |         22 |         64130.84
+ 1969 | hospice        |          1 |         11353.93
+ 1969 | outpatient     |          1 |           142.58
+ 1969 | wellness       |         31 |          8786.32
+ 1970 | ambulatory     |         26 |         11583.61
+ 1970 | emergency      |          1 |           146.18
+ 1970 | inpatient      |          1 |           146.18
+ 1970 | outpatient     |          3 |           327.09
+ 1970 | urgentcare     |          1 |           142.58
+ 1970 | wellness       |         31 |          8415.96
+ 1971 | ambulatory     |         18 |         13740.54
+ 1971 | emergency      |          2 |          1096.69
+ 1971 | inpatient      |          1 |           146.18
+ 1971 | urgentcare     |          1 |           142.58
+ 1971 | wellness       |         20 |          7103.20
+ 1972 | ambulatory     |         18 |          9614.52
+ 1972 | emergency      |          1 |           146.18
+ 1972 | hospice        |          1 |         11353.93
+ 1972 | inpatient      |          3 |         27173.86
+ 1972 | outpatient     |          3 |           256.65
+ 1972 | wellness       |         31 |          7752.61
+ 1973 | ambulatory     |         54 |         37541.96
+ 1973 | emergency      |          2 |         21330.67
+ 1973 | inpatient      |          1 |          1381.91
+ 1973 | outpatient     |          4 |           342.20
+ 1973 | wellness       |         34 |          7074.16
+ 1974 | ambulatory     |         22 |         17790.70
+ 1974 | emergency      |          2 |          6293.75
+ 1974 | hospice        |          1 |         11353.93
+ 1974 | inpatient      |          2 |           242.07
+ 1974 | outpatient     |          1 |            85.55
+ 1974 | urgentcare     |          2 |          1150.88
+ 1974 | wellness       |         28 |          7564.48
+ 1975 | ambulatory     |         32 |         27062.30
+ 1975 | emergency      |          3 |         22614.39
+ 1975 | inpatient      |          3 |           331.99
+ 1975 | outpatient     |         10 |          3791.03
+ 1975 | wellness       |         35 |         10502.96
+ 1976 | ambulatory     |         20 |         27042.37
+ 1976 | emergency      |          4 |          4845.62
+ 1976 | inpatient      |          4 |           467.78
+ 1976 | outpatient     |          8 |          2701.73
+ 1976 | wellness       |         40 |         12284.06
+ 1977 | ambulatory     |         31 |         38258.36
+ 1977 | emergency      |          1 |           146.18
+ 1977 | hospice        |          2 |         22707.86
+ 1977 | outpatient     |          9 |          5086.06
+ 1977 | urgentcare     |          1 |           507.44
+ 1977 | wellness       |         43 |         11358.97
+ 1978 | ambulatory     |         29 |         29049.40
+ 1978 | emergency      |          4 |           591.52
+ 1978 | inpatient      |          5 |          1551.59
+ 1978 | outpatient     |          6 |          2522.59
+ 1978 | urgentcare     |          3 |          1522.76
+ 1978 | wellness       |         63 |         12586.68
+ 1979 | ambulatory     |         26 |         35082.82
+ 1979 | emergency      |          4 |          6647.73
+ 1979 | inpatient      |          4 |         38901.32
+ 1979 | outpatient     |          8 |          4390.43
+ 1979 | snf            |          1 |         12571.37
+ 1979 | urgentcare     |          3 |          3580.57
+ 1979 | wellness       |         44 |         12118.42
+ 1980 | ambulatory     |         69 |         77493.19
+ 1980 | emergency      |          6 |         15938.38
+ 1980 | hospice        |          1 |         11353.93
+ 1980 | inpatient      |          8 |        151686.99
+ 1980 | outpatient     |         14 |         36797.70
+ 1980 | wellness       |         47 |         10618.55
+ 1981 | ambulatory     |        139 |        216029.60
+ 1981 | emergency      |          6 |         15253.69
+ 1981 | inpatient      |         13 |        537148.10
+ 1981 | outpatient     |         15 |         10291.32
+ 1981 | urgentcare     |          8 |          5023.44
+ 1981 | wellness       |         40 |          9955.63
+ 1982 | ambulatory     |        183 |        172733.47
+ 1982 | emergency      |          3 |           438.54
+ 1982 | hospice        |          1 |          3157.33
+ 1982 | inpatient      |         16 |        805163.27
+ 1982 | outpatient     |         14 |          9672.99
+ 1982 | urgentcare     |          5 |          3438.65
+ 1982 | wellness       |         40 |         13174.69
+ 1983 | ambulatory     |        194 |        239941.52
+ 1983 | emergency      |          6 |          7297.73
+ 1983 | inpatient      |         18 |        668341.37
+ 1983 | outpatient     |         12 |         11355.65
+ 1983 | snf            |          1 |          7687.80
+ 1983 | urgentcare     |          1 |          1649.71
+ 1983 | wellness       |         42 |         15250.78
+ 1984 | ambulatory     |        139 |        125558.70
+ 1984 | emergency      |          3 |           832.23
+ 1984 | hospice        |          2 |         25296.26
+ 1984 | inpatient      |         12 |        743354.25
+ 1984 | outpatient     |         12 |          4512.95
+ 1984 | urgentcare     |         13 |         10397.05
+ 1984 | wellness       |         46 |         13065.04
+ 1985 | ambulatory     |         99 |        158910.57
+ 1985 | emergency      |          4 |          2081.31
+ 1985 | hospice        |          3 |         48729.39
+ 1985 | inpatient      |         15 |        464967.56
+ 1985 | outpatient     |         15 |         10957.79
+ 1985 | urgentcare     |          7 |          6045.82
+ 1985 | wellness       |         61 |         16614.29
+ 1986 | ambulatory     |         52 |        164323.68
+ 1986 | emergency      |          2 |         20285.18
+ 1986 | hospice        |          1 |         13942.33
+ 1986 | inpatient      |          6 |         23010.77
+ 1986 | outpatient     |         17 |         16581.63
+ 1986 | urgentcare     |          9 |          5251.25
+ 1986 | wellness       |         73 |         17657.73
+ 1987 | ambulatory     |        108 |        193817.76
+ 1987 | emergency      |          2 |          4622.47
+ 1987 | inpatient      |          5 |           630.32
+ 1987 | outpatient     |         14 |          6900.82
+ 1987 | urgentcare     |          6 |          4167.32
+ 1987 | wellness       |         51 |         23284.91
+ 1988 | ambulatory     |        136 |        226938.86
+ 1988 | emergency      |          3 |          4433.25
+ 1988 | hospice        |          1 |         11353.93
+ 1988 | inpatient      |          3 |         19627.52
+ 1988 | outpatient     |         19 |         12219.81
+ 1988 | urgentcare     |          6 |          4824.28
+ 1988 | wellness       |         56 |         16053.49
+ 1989 | ambulatory     |        140 |        160419.10
+ 1989 | emergency      |          2 |         11808.52
+ 1989 | inpatient      |          6 |           643.20
+ 1989 | outpatient     |         23 |         27676.25
+ 1989 | urgentcare     |          3 |          2632.62
+ 1989 | wellness       |         61 |         18127.16
+ 1990 | ambulatory     |        164 |        232019.55
+ 1990 | emergency      |         44 |         58588.29
+ 1990 | inpatient      |          6 |         15863.84
+ 1990 | outpatient     |         31 |         23402.37
+ 1990 | urgentcare     |          9 |          7747.77
+ 1990 | wellness       |         64 |         19867.96
+ 1991 | ambulatory     |        140 |        301938.59
+ 1991 | emergency      |         15 |          6612.38
+ 1991 | hospice        |          4 |         27728.32
+ 1991 | inpatient      |          8 |         50822.42
+ 1991 | outpatient     |         30 |         17914.99
+ 1991 | snf            |          1 |          3130.72
+ 1991 | urgentcare     |         19 |         15892.90
+ 1991 | wellness       |         61 |         19922.80
+ 1992 | ambulatory     |        209 |        251612.54
+ 1992 | emergency      |         12 |          3022.11
+ 1992 | hospice        |          2 |         22707.86
+ 1992 | inpatient      |          5 |          6124.66
+ 1992 | outpatient     |         22 |         16489.77
+ 1992 | urgentcare     |         11 |          7608.46
+ 1992 | wellness       |         67 |         18702.08
+ 1993 | ambulatory     |        200 |        334045.96
+ 1993 | emergency      |         11 |          4211.99
+ 1993 | hospice        |          1 |          3157.33
+ 1993 | inpatient      |          7 |         40231.22
+ 1993 | outpatient     |         26 |         21827.75
+ 1993 | urgentcare     |         12 |         10957.68
+ 1993 | wellness       |         48 |         16993.95
+ 1994 | ambulatory     |        258 |        292412.16
+ 1994 | emergency      |         11 |          3031.12
+ 1994 | hospice        |          1 |          5314.33
+ 1994 | inpatient      |         12 |         12330.17
+ 1994 | outpatient     |         25 |         27676.51
+ 1994 | snf            |          1 |         13622.20
+ 1994 | urgentcare     |         21 |         13934.66
+ 1994 | wellness       |         77 |         36657.27
+ 1995 | ambulatory     |        193 |        190327.91
+ 1995 | emergency      |         18 |          6735.45
+ 1995 | hospice        |          3 |         40532.79
+ 1995 | inpatient      |          6 |         13674.73
+ 1995 | outpatient     |         25 |         12677.43
+ 1995 | snf            |          1 |          6150.52
+ 1995 | urgentcare     |         15 |         10486.38
+ 1995 | wellness       |         80 |         20662.39
+ 1996 | ambulatory     |        184 |        175054.54
+ 1996 | emergency      |         17 |          6522.82
+ 1996 | hospice        |          1 |         14373.73
+ 1996 | inpatient      |         12 |          1730.11
+ 1996 | outpatient     |         13 |         13168.38
+ 1996 | snf            |          1 |          3562.12
+ 1996 | urgentcare     |          5 |          2853.74
+ 1996 | wellness       |         70 |         27180.48
+ 1997 | ambulatory     |        154 |        298643.10
+ 1997 | emergency      |         11 |         40203.26
+ 1997 | inpatient      |         18 |        590212.73
+ 1997 | outpatient     |         21 |         73670.27
+ 1997 | urgentcare     |         15 |          9893.45
+ 1997 | wellness       |         73 |         27611.69
+ 1998 | ambulatory     |        110 |        118433.38
+ 1998 | emergency      |          5 |         11763.56
+ 1998 | hospice        |          1 |         10922.53
+ 1998 | inpatient      |         14 |        538659.77
+ 1998 | outpatient     |         19 |         14688.45
+ 1998 | urgentcare     |         10 |          8370.63
+ 1998 | wellness       |         85 |         36097.96
+ 1999 | ambulatory     |         76 |        170741.47
+ 1999 | emergency      |         12 |         61420.90
+ 1999 | hospice        |          1 |         11353.93
+ 1999 | inpatient      |         15 |        694689.98
+ 1999 | outpatient     |         22 |         25146.77
+ 1999 | urgentcare     |          8 |         18061.78
+ 1999 | virtual        |          8 |           600.00
+ 1999 | wellness       |         82 |         29543.10
+ 2000 | ambulatory     |        104 |        297743.40
+ 2000 | emergency      |         13 |         30614.62
+ 2000 | inpatient      |         18 |        411951.41
+ 2000 | outpatient     |         31 |         66931.24
+ 2000 | urgentcare     |          4 |          7670.92
+ 2000 | wellness       |        101 |         47594.20
+ 2001 | ambulatory     |        218 |        243526.08
+ 2001 | emergency      |         14 |         46106.45
+ 2001 | hospice        |          3 |         90143.79
+ 2001 | inpatient      |         11 |        260808.65
+ 2001 | outpatient     |         23 |         66137.30
+ 2001 | urgentcare     |          8 |          3012.40
+ 2001 | wellness       |         82 |         47331.88
+ 2002 | ambulatory     |        227 |        462218.76
+ 2002 | emergency      |         17 |         33822.29
+ 2002 | hospice        |          2 |         25727.66
+ 2002 | inpatient      |          7 |           918.83
+ 2002 | outpatient     |         27 |         36036.28
+ 2002 | urgentcare     |         10 |         13540.95
+ 2002 | wellness       |         96 |         54957.17
+ 2003 | ambulatory     |        217 |        309032.04
+ 2003 | emergency      |         13 |         50461.59
+ 2003 | hospice        |          1 |          5314.33
+ 2003 | inpatient      |         10 |          1345.07
+ 2003 | outpatient     |         21 |         37574.97
+ 2003 | urgentcare     |          8 |         20814.02
+ 2003 | wellness       |         92 |         51206.89
+ 2004 | ambulatory     |        217 |        272554.53
+ 2004 | emergency      |         11 |          7554.70
+ 2004 | hospice        |          1 |         14373.73
+ 2004 | inpatient      |          8 |          1169.44
+ 2004 | outpatient     |         34 |         30748.33
+ 2004 | urgentcare     |         23 |         16843.88
+ 2004 | wellness       |        105 |         59907.98
+ 2005 | ambulatory     |        151 |        259777.35
+ 2005 | emergency      |         16 |         44122.62
+ 2005 | hospice        |          3 |         34924.59
+ 2005 | inpatient      |         18 |        264356.61
+ 2005 | outpatient     |         41 |        108342.74
+ 2005 | urgentcare     |         17 |         13058.13
+ 2005 | wellness       |         93 |         45198.82
+ 2006 | ambulatory     |        108 |        232742.76
+ 2006 | emergency      |         18 |         10174.52
+ 2006 | inpatient      |         15 |        562948.39
+ 2006 | outpatient     |         49 |         71571.74
+ 2006 | snf            |          1 |         13052.92
+ 2006 | urgentcare     |         36 |         24997.41
+ 2006 | wellness       |        112 |         52708.44
+ 2007 | ambulatory     |        233 |        427773.22
+ 2007 | emergency      |          8 |          8572.99
+ 2007 | hospice        |          1 |         11353.93
+ 2007 | inpatient      |         16 |        350771.98
+ 2007 | outpatient     |         32 |         43110.89
+ 2007 | urgentcare     |         17 |         11802.00
+ 2007 | wellness       |        125 |         83198.60
+ 2008 | ambulatory     |        249 |        562437.91
+ 2008 | emergency      |         10 |         12396.15
+ 2008 | hospice        |          2 |         19256.66
+ 2008 | inpatient      |         17 |        744308.43
+ 2008 | outpatient     |         52 |         74325.66
+ 2008 | urgentcare     |         16 |         36532.16
+ 2008 | wellness       |        132 |        107620.31
+ 2009 | ambulatory     |        314 |        644533.79
+ 2009 | emergency      |         20 |        136206.84
+ 2009 | hospice        |          9 |         69398.97
+ 2009 | inpatient      |         21 |        630501.54
+ 2009 | outpatient     |         65 |         96297.04
+ 2009 | snf            |          1 |         57362.64
+ 2009 | urgentcare     |         31 |         18191.74
+ 2009 | wellness       |        129 |         98829.84
+ 2010 | ambulatory     |        537 |        629250.83
+ 2010 | emergency      |         10 |          8739.71
+ 2010 | hospice        |          1 |         11353.93
+ 2010 | inpatient      |         17 |        420460.74
+ 2010 | outpatient     |         62 |        118010.40
+ 2010 | urgentcare     |         20 |         22431.88
+ 2010 | wellness       |        148 |         89983.43
+ 2011 | ambulatory     |        461 |        656753.25
+ 2011 | emergency      |         19 |         23373.59
+ 2011 | hospice        |          1 |          4020.13
+ 2011 | inpatient      |         21 |        986664.02
+ 2011 | outpatient     |         65 |        156027.66
+ 2011 | urgentcare     |         41 |         33716.77
+ 2011 | wellness       |        156 |         99209.08
+ 2012 | ambulatory     |        619 |        589217.82
+ 2012 | emergency      |         12 |         43852.90
+ 2012 | home           |         25 |         15900.48
+ 2012 | hospice        |          1 |         11353.93
+ 2012 | inpatient      |         14 |        412958.55
+ 2012 | outpatient     |         64 |        142726.06
+ 2012 | snf            |          2 |         13624.06
+ 2012 | urgentcare     |         23 |         58470.37
+ 2012 | wellness       |        177 |        106475.70
+ 2013 | ambulatory     |        545 |        586208.66
+ 2013 | emergency      |         14 |         18523.78
+ 2013 | hospice        |          2 |         20550.86
+ 2013 | inpatient      |         12 |         31234.63
+ 2013 | outpatient     |         60 |        157040.75
+ 2013 | urgentcare     |         32 |         82914.10
+ 2013 | wellness       |        195 |        144251.06
+ 2014 | ambulatory     |        640 |        594113.63
+ 2014 | emergency      |         20 |         31090.55
+ 2014 | hospice        |          2 |         19688.06
+ 2014 | inpatient      |          9 |         21740.94
+ 2014 | outpatient     |        262 |        111144.08
+ 2014 | snf            |          1 |         30006.05
+ 2014 | urgentcare     |         30 |         80738.13
+ 2014 | wellness       |        272 |        132280.81
+ 2015 | ambulatory     |        424 |        544085.70
+ 2015 | emergency      |         25 |         49719.31
+ 2015 | hospice        |          4 |         32042.32
+ 2015 | inpatient      |         18 |        482439.54
+ 2015 | outpatient     |         86 |        151556.90
+ 2015 | urgentcare     |         48 |         91740.07
+ 2015 | wellness       |        375 |        150319.93
+ 2016 | ambulatory     |        499 |        757865.02
+ 2016 | emergency      |         52 |         84365.85
+ 2016 | home           |         16 |         11880.03
+ 2016 | hospice        |          6 |         94007.58
+ 2016 | inpatient      |         31 |       1139260.04
+ 2016 | outpatient     |        209 |        202924.08
+ 2016 | snf            |          2 |         18124.94
+ 2016 | urgentcare     |         81 |         72714.48
+ 2016 | virtual        |          2 |           250.00
+ 2016 | wellness       |        585 |        223462.34
+ 2017 | ambulatory     |       1923 |       7509557.25
+ 2017 | emergency      |        191 |        427077.58
+ 2017 | home           |         29 |         16978.96
+ 2017 | hospice        |          4 |         48004.12
+ 2017 | inpatient      |         44 |       1448833.31
+ 2017 | outpatient     |        456 |        698946.95
+ 2017 | snf            |         18 |        196134.15
+ 2017 | urgentcare     |        164 |        131464.82
+ 2017 | wellness       |        903 |        916394.92
+ 2018 | ambulatory     |       2147 |       8097869.30
+ 2018 | emergency      |        201 |        470450.38
+ 2018 | hospice        |          8 |         68398.64
+ 2018 | inpatient      |         48 |        920706.11
+ 2018 | outpatient     |        473 |        802234.47
+ 2018 | snf            |         13 |        132778.37
+ 2018 | urgentcare     |        167 |        145401.31
+ 2018 | virtual        |          2 |           250.00
+ 2018 | wellness       |        928 |        929441.89
+ 2019 | ambulatory     |       2389 |       8711964.26
+ 2019 | emergency      |        231 |        836141.28
+ 2019 | home           |          6 |          6595.08
+ 2019 | hospice        |          7 |         82065.91
+ 2019 | inpatient      |         53 |       1225990.78
+ 2019 | outpatient     |        483 |        701955.64
+ 2019 | snf            |         16 |        213134.46
+ 2019 | urgentcare     |        249 |        207266.38
+ 2019 | virtual        |          3 |           343.10
+ 2019 | wellness       |        945 |        961281.27
+ 2020 | ambulatory     |       2409 |       7719639.47
+ 2020 | emergency      |        172 |        357458.41
+ 2020 | home           |         28 |         15058.39
+ 2020 | hospice        |          2 |         27884.66
+ 2020 | inpatient      |         74 |       2046054.41
+ 2020 | outpatient     |        536 |        831930.88
+ 2020 | snf            |         20 |        373649.74
+ 2020 | urgentcare     |        220 |        197027.07
+ 2020 | virtual        |          8 |          1487.01
+ 2020 | wellness       |        910 |        896483.51
+ 2021 | ambulatory     |       2704 |       8292741.47
+ 2021 | emergency      |        216 |        428957.82
+ 2021 | home           |         21 |         13280.03
+ 2021 | hospice        |          9 |        110222.57
+ 2021 | inpatient      |         60 |       1069992.02
+ 2021 | outpatient     |       1772 |       1151373.98
+ 2021 | snf            |         11 |        172681.41
+ 2021 | urgentcare     |        225 |        210939.49
+ 2021 | virtual        |         40 |         12384.71
+ 2021 | wellness       |        921 |        927645.43
+ 2022 | ambulatory     |       2864 |       9400404.83
+ 2022 | emergency      |        174 |        471247.40
+ 2022 | home           |         63 |         41444.07
+ 2022 | hospice        |         10 |         87655.30
+ 2022 | inpatient      |         43 |        754224.00
+ 2022 | outpatient     |        549 |        774858.05
+ 2022 | snf            |         17 |        304255.59
+ 2022 | urgentcare     |        230 |        211259.26
+ 2022 | virtual        |         27 |         21671.89
+ 2022 | wellness       |        928 |        931884.31
+ 2023 | ambulatory     |       2620 |       8379687.25
+ 2023 | emergency      |        205 |        564706.52
+ 2023 | home           |         18 |         14510.93
+ 2023 | hospice        |          8 |        134834.24
+ 2023 | inpatient      |         48 |        868327.28
+ 2023 | outpatient     |        507 |        796164.92
+ 2023 | snf            |         15 |        225609.54
+ 2023 | urgentcare     |        230 |        203847.39
+ 2023 | virtual        |         16 |          9088.28
+ 2023 | wellness       |        922 |        951805.89
+ 2024 | ambulatory     |       2815 |       9329207.89
+ 2024 | emergency      |        201 |        589237.47
+ 2024 | home           |         55 |         36304.13
+ 2024 | hospice        |         10 |        124324.30
+ 2024 | inpatient      |         49 |       1155100.24
+ 2024 | outpatient     |        566 |        677360.07
+ 2024 | snf            |         16 |        255991.21
+ 2024 | urgentcare     |        247 |        198197.93
+ 2024 | virtual        |         14 |          7990.67
+ 2024 | wellness       |        923 |        943411.06
+ 2025 | ambulatory     |       2604 |       8520567.33
+ 2025 | emergency      |        165 |        511844.70
+ 2025 | home           |         43 |         27134.82
+ 2025 | hospice        |         11 |        168896.03
+ 2025 | inpatient      |         43 |       1558019.82
+ 2025 | outpatient     |        598 |        780616.91
+ 2025 | snf            |         20 |        268942.17
+ 2025 | urgentcare     |        282 |        232709.39
+ 2025 | virtual        |          6 |         23205.46
+ 2025 | wellness       |        915 |        937848.89
+ 2026 | ambulatory     |       2493 |       9081644.43
+ 2026 | emergency      |        173 |        458557.15
+ 2026 | home           |         30 |         18819.39
+ 2026 | hospice        |         10 |         82478.50
+ 2026 | inpatient      |         69 |       1705850.82
+ 2026 | outpatient     |        560 |        759760.77
+ 2026 | snf            |         17 |        327079.29
+ 2026 | urgentcare     |        237 |        206274.35
+ 2026 | virtual        |         10 |          7025.92
+ 2026 | wellness       |        890 |        930194.38
+(552 rows)
+
+                   reason                   | encounterclass | encounters 
+--------------------------------------------+----------------+------------
+ Encounter for problem (procedure)          | ambulatory     |      14508
+ General examination of patient (procedure) | wellness       |      10241
+ Encounter for check up (procedure)         | ambulatory     |       7373
+ Encounter for check up (procedure)         | outpatient     |       3943
+ Well child visit (procedure)               | wellness       |       3777
+ Encounter for symptom (procedure)          | ambulatory     |       3534
+ Urgent care clinic (environment)           | urgentcare     |       2888
+ Prenatal visit (regime/therapy)            | ambulatory     |       2354
+ Emergency room admission (procedure)       | emergency      |       1979
+ Follow-up encounter (procedure)            | ambulatory     |       1688
+(10 rows)
+
+ discharges | readmissions | readmission_pct 
+------------+--------------+-----------------
+       1043 |          184 |            17.6
+(1 row)
+
+                                 index_reason                                 | discharges | readmitted | readmission_pct 
+------------------------------------------------------------------------------+------------+------------+-----------------
+ Aortic valve stenosis (disorder)                                             |          6 |          6 |           100.0
+ Primary small cell malignant neoplasm of lung  TNM stage 1 (disorder)        |         55 |         46 |            83.6
+ History of coronary artery bypass grafting (situation)                       |         82 |         45 |            54.9
+ Abnormal findings diagnostic imaging heart+coronary circulat (finding)       |         29 |         13 |            44.8
+ History of aortic valve replacement (situation)                              |          6 |          2 |            33.3
+ Non-small cell carcinoma of lung  TNM stage 1 (disorder)                     |        279 |         64 |            22.9
+ Malignant neoplasm of breast (disorder)                                      |         11 |          1 |             9.1
+ Acute non-ST segment elevation myocardial infarction (disorder)              |         34 |          3 |             8.8
+ Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder) |         23 |          1 |             4.3
+ Awaiting transplantation of kidney (situation)                               |         27 |          1 |             3.7
+ Chronic congestive heart failure (disorder)                                  |         37 |          1 |             2.7
+ Dependent drug abuse (disorder)                                              |        132 |          1 |             0.8
+ Sterilization requested (situation)                                          |        127 |          0 |             0.0
+ Appendicitis (disorder)                                                      |         52 |          0 |             0.0
+ Sleep disorder (disorder)                                                    |         51 |          0 |             0.0
+ Acute ST segment elevation myocardial infarction (disorder)                  |         17 |          0 |             0.0
+ Tubal pregnancy (disorder)                                                   |         15 |          0 |             0.0
+ Rupture of patellar tendon (disorder)                                        |          9 |          0 |             0.0
+ Malignant neoplasm of colon (disorder)                                       |          9 |          0 |             0.0
+ Injury of anterior cruciate ligament (disorder)                              |          9 |          0 |             0.0
+ Injury of medial collateral ligament of knee (disorder)                      |          8 |          0 |             0.0
+ Overlapping malignant neoplasm of colon (disorder)                           |          6 |          0 |             0.0
+(22 rows)
+
+ encounterclass | stays | avg_days | median_days 
+----------------+-------+----------+-------------
+ ambulatory     | 34206 |     0.08 |        0.06
+ wellness       | 14155 |     0.03 |        0.03
+ outpatient     |  8147 |     0.02 |        0.01
+ urgentcare     |  2906 |     0.03 |        0.03
+ emergency      |  2465 |     0.24 |        0.04
+ inpatient      |  1043 |     4.48 |        3.29
+ home           |   334 |     0.01 |        0.01
+ snf            |   178 |    20.25 |       14.51
+ hospice        |   150 |    23.57 |       23.02
+ virtual        |   136 |     0.02 |        0.01
+(10 rows)
+
+ ed_visits | admitted_within_24h | admitted_pct 
+-----------+---------------------+--------------
+      2465 |                 100 |          4.1
+(1 row)
+
+ encounterclass | encounters | avg_claim_cost | avg_payer_coverage | coverage_pct 
+----------------+------------+----------------+--------------------+--------------
+ inpatient      |       1043 |       23911.66 |           20483.85 |         85.7
+ snf            |        178 |       15242.32 |           11508.85 |         75.5
+ hospice        |        150 |       11649.10 |            9501.59 |         81.6
+ ambulatory     |      34206 |        2856.66 |            2108.73 |         73.8
+ emergency      |       2465 |        2491.60 |            1717.20 |         68.9
+ outpatient     |       8147 |        1236.41 |             802.27 |         64.9
+ urgentcare     |       2906 |         936.00 |             688.60 |         73.6
+ wellness       |      14155 |         816.79 |             346.20 |         42.4
+ home           |        334 |         652.41 |             541.26 |         83.0
+ virtual        |        136 |         619.83 |             355.62 |         57.4
+(10 rows)
+
+ cost_rank |                  id                  | gender | age | lifetime_claim_cost | encounters 
+-----------+--------------------------------------+--------+-----+---------------------+------------
+         1 | 4c7b8d03-378a-991b-82d9-715f1cfb2fe1 | M      |  59 |          3529898.19 |        132
+         2 | 74738f3b-b5b9-f248-c6ee-e35df187b5a1 | M      |  70 |          3523412.14 |        663
+         3 | 990c9483-99f3-014a-b570-3459909c2b55 | M      |  75 |          2659059.26 |        207
+         4 | 46402773-ac03-6b82-70af-b30afff58157 | M      |  69 |          2573332.15 |         85
+         5 | f9366ae9-a2cf-d4ba-ab4a-917c45c60cf6 | F      |  66 |          2520620.71 |         79
+         6 | 21401427-3205-12a4-412c-816bdc327d85 | F      |  65 |          2012282.33 |        554
+         7 | 939e1f7c-13f2-4423-7189-6bb5e98541af | F      |  55 |          1826892.16 |         62
+         8 | 288427c5-ee03-f47e-6872-def5772f427c | M      |  70 |          1778558.27 |        168
+         9 | f2a2f2c6-30a4-28bf-5038-2805150e7bcd | F      |  72 |          1316842.82 |        199
+        10 | 62438d5c-0d52-0513-ff4c-bbd6e1597dd2 | M      |  51 |          1257267.33 |         70
+(10 rows)
+
+         payer          | encounters | pct_of_encounters 
+------------------------+------------+-------------------
+ Medicare               |      18479 |              29.0
+ Medicaid               |       8980 |              14.1
+ Humana                 |       8151 |              12.8
+ NO_INSURANCE           |       5645 |               8.9
+ Cigna Health           |       4204 |               6.6
+ Blue Cross Blue Shield |       4184 |               6.6
+ UnitedHealthcare       |       3838 |               6.0
+ Dual Eligible          |       3498 |               5.5
+ Aetna                  |       3393 |               5.3
+ Anthem                 |       3348 |               5.3
+(10 rows)
+
+ med_bucket | patients | avg_distinct_meds 
+------------+----------+-------------------
+ 0-1        |       57 |               1.0
+ 10+        |      227 |              14.5
+ 2-4        |      354 |               3.1
+ 5-9        |      478 |               6.6
+(4 rows)
+
+ med_bucket | patients_with_admission | readmitted | readmission_pct 
+------------+-------------------------+------------+-----------------
+ 0-1        |                       8 |          0 |             0.0
+ 10+        |                     154 |         50 |            32.5
+ 2-4        |                      70 |          1 |             1.4
+ 5-9        |                     152 |          3 |             2.0
+(4 rows)
+
+      a1c_category      | patients 
+------------------------+----------
+ diabetes range (>=6.5) |       25
+ normal (<5.7)          |      113
+ prediabetes (5.7-6.4)  |      342
+(3 rows)
+
+ bmi_category | patients | avg_bmi 
+--------------+----------+---------
+ normal       |      168 |    22.0
+ obese        |      237 |    31.6
+ overweight   |      594 |    28.0
+ underweight  |      115 |    16.3
+(4 rows)
+
+ age_band | patients | with_hypertension | prevalence_pct 
+----------+----------+-------------------+----------------
+ 0-17     |      228 |                 0 |            0.0
+ 18-39    |      303 |                12 |            4.0
+ 40-64    |      397 |               149 |           37.5
+ 65+      |      212 |                95 |           44.8
+(4 rows)
+
+ age_band | patients | immunized | coverage_pct 
+----------+----------+-----------+--------------
+ 0-17     |      228 |       228 |        100.0
+ 18-39    |      303 |       303 |        100.0
+ 40-64    |      397 |       397 |        100.0
+ 65+      |      212 |       212 |        100.0
+(4 rows)
+
+            condition_a            |            condition_b            | patients_with_both 
+-----------------------------------+-----------------------------------+--------------------
+ Gingivitis (disorder)             | Medication review due (situation) |                940
+ Medication review due (situation) | Stress (finding)                  |                896
+ Full-time employment (finding)    | Medication review due (situation) |                892
+ Full-time employment (finding)    | Stress (finding)                  |                881
+ Gingivitis (disorder)             | Stress (finding)                  |                815
+ Full-time employment (finding)    | Gingivitis (disorder)             |                811
+ Medication review due (situation) | Viral sinusitis (disorder)        |                736
+ Medication review due (situation) | Part-time employment (finding)    |                722
+ Part-time employment (finding)    | Stress (finding)                  |                719
+ Full-time employment (finding)    | Part-time employment (finding)    |                712
+(10 rows)
+
+              patient_id              | year | encounters | cumulative_encounters 
+--------------------------------------+------+------------+-----------------------
+ 001d6315-12af-902f-0cec-223f63d5c152 | 2023 |          2 |                     2
+ 001d6315-12af-902f-0cec-223f63d5c152 | 2024 |          4 |                     6
+ 001d6315-12af-902f-0cec-223f63d5c152 | 2025 |          3 |                     9
+ 001d6315-12af-902f-0cec-223f63d5c152 | 2026 |          4 |                    13
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 1991 |          1 |                     1
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 1998 |          1 |                     2
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2012 |          1 |                     3
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2013 |          1 |                     4
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2015 |          1 |                     5
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2017 |         13 |                    18
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2019 |          2 |                    20
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2021 |          5 |                    25
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2022 |          1 |                    26
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2023 |          1 |                    27
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2024 |          1 |                    28
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2025 |          7 |                    35
+ 006232dd-9560-5c9a-1430-c5ceaacb45c3 | 2026 |          2 |                    37
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 1999 |          1 |                     1
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2000 |          1 |                     2
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2009 |          1 |                     3
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2015 |          1 |                     4
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2016 |          3 |                     7
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2017 |          6 |                    13
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2018 |          9 |                    22
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2019 |          5 |                    27
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2020 |          8 |                    35
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2021 |          7 |                    42
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2022 |         11 |                    53
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2023 |          6 |                    59
+ 006b4ba9-5401-b549-8a78-81ebfdc104bc | 2024 |          8 |                    67
+(30 rows)
+
+ encounterclass | gaps_measured | median_days_between 
+----------------+---------------+---------------------
+ home           |           334 |                 1.0
+ snf            |           178 |                 1.6
+ virtual        |           136 |                 7.0
+ ambulatory     |         33920 |                 7.0
+ urgentcare     |          2902 |                 8.2
+ emergency      |          2421 |                14.0
+ inpatient      |          1026 |                19.1
+ outpatient     |          8116 |                28.0
+ hospice        |           150 |                35.0
+ wellness       |         13397 |               329.0
+(10 rows)
+
+ age_band_at_death | deaths | avg_days_since_last_visit 
+-------------------+--------+---------------------------
+ 0-17              |     15 |                      -5.9
+ 18-39             |     12 |                      -4.0
+ 40-64             |     67 |                      -7.1
+ 65+               |     46 |                      -5.9
+(4 rows)
+
+ workload_rank |         provider         |    speciality    | encounters 
+---------------+--------------------------+------------------+------------
+             1 | See995 Stoltenberg489    | GENERAL PRACTICE |       2961
+             2 | Willian804 Batz141       | GENERAL PRACTICE |       1759
+             3 | Juan88 Rendón540         | GENERAL PRACTICE |       1734
+             4 | Leopoldo762 Keebler762   | GENERAL PRACTICE |       1226
+             5 | Kristina583 Bashirian201 | GENERAL PRACTICE |       1090
+             6 | Chu728 Weber641          | GENERAL PRACTICE |       1039
+             7 | Michel472 Zulauf375      | GENERAL PRACTICE |        925
+             8 | Miguel815 Roberts511     | GENERAL PRACTICE |        915
+             9 | Daniel959 Wolff180       | GENERAL PRACTICE |        914
+            10 | Alysha630 Koch169        | GENERAL PRACTICE |        911
+            11 | Houston994 Funk324       | GENERAL PRACTICE |        894
+            12 | Waylon572 Kovacek682     | GENERAL PRACTICE |        850
+            13 | Chang901 Kutch271        | GENERAL PRACTICE |        835
+            14 | Cira533 Hane680          | GENERAL PRACTICE |        804
+            15 | Madelaine318 Walker122   | GENERAL PRACTICE |        780
+(15 rows)
+
+                                            procedure                                            | readmitted_patients | non_readmitted_patients 
+-------------------------------------------------------------------------------------------------+---------------------+-------------------------
+ Assessment of health and social care needs (procedure)                                          |                  54 |                     110
+ Medication reconciliation (procedure)                                                           |                  54 |                     111
+ Examination of gingivae (procedure)                                                             |                  53 |                     111
+ Patient referral for dental care (procedure)                                                    |                  53 |                     111
+ Depression screening (procedure)                                                                |                  53 |                     110
+ Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure) |                  53 |                     111
+ Oral health education (procedure)                                                               |                  53 |                     111
+ Assessment of anxiety (procedure)                                                               |                  53 |                     108
+ Dental consultation and report (procedure)                                                      |                  53 |                     111
+ Dental care (regime/therapy)                                                                    |                  53 |                     111
+(10 rows)
+
+    category    | year | observations 
+----------------+------+--------------
+ exam           | 1946 |            1
+ exam           | 1949 |            1
+ exam           | 1954 |            1
+ exam           | 1962 |            1
+ exam           | 1963 |            6
+ exam           | 1964 |            8
+ exam           | 1965 |            4
+ exam           | 1966 |            4
+ exam           | 1967 |            4
+ exam           | 1968 |            4
+ exam           | 1969 |            7
+ exam           | 1970 |            4
+ exam           | 1971 |            4
+ exam           | 1972 |            2
+ exam           | 1975 |            5
+ exam           | 1976 |            6
+ exam           | 1977 |            5
+ exam           | 1978 |            5
+ exam           | 1979 |            5
+ exam           | 1980 |            6
+ exam           | 1981 |            7
+ exam           | 1982 |           11
+ exam           | 1983 |            7
+ exam           | 1984 |            4
+ exam           | 1985 |            6
+ exam           | 1986 |           19
+ exam           | 1987 |           14
+ exam           | 1988 |           10
+ exam           | 1989 |           13
+ exam           | 1990 |           22
+ exam           | 1991 |           14
+ exam           | 1992 |           18
+ exam           | 1993 |           21
+ exam           | 1994 |           20
+ exam           | 1995 |           10
+ exam           | 1996 |            8
+ exam           | 1997 |            2
+ exam           | 1998 |            1
+ exam           | 2000 |            6
+ exam           | 2001 |            7
+ exam           | 2002 |           12
+ exam           | 2003 |           11
+ exam           | 2004 |           12
+ exam           | 2005 |           12
+ exam           | 2006 |           14
+ exam           | 2007 |           26
+ exam           | 2008 |           39
+ exam           | 2009 |           25
+ exam           | 2010 |           25
+ exam           | 2011 |           16
+ exam           | 2012 |           18
+ exam           | 2013 |           23
+ exam           | 2014 |           45
+ exam           | 2015 |           28
+ exam           | 2016 |           45
+ exam           | 2017 |          185
+ exam           | 2018 |          225
+ exam           | 2019 |          202
+ exam           | 2020 |          201
+ exam           | 2021 |          207
+ exam           | 2022 |          215
+ exam           | 2023 |          223
+ exam           | 2024 |          226
+ exam           | 2025 |          244
+ exam           | 2026 |          220
+ imaging        | 1972 |            6
+ imaging        | 1975 |            2
+ imaging        | 1976 |            2
+ imaging        | 1977 |            2
+ imaging        | 1978 |            2
+ imaging        | 1979 |            2
+ imaging        | 1980 |            2
+ imaging        | 1981 |            2
+ imaging        | 1982 |            4
+ imaging        | 1983 |            2
+ imaging        | 1985 |            2
+ imaging        | 1986 |            8
+ imaging        | 1987 |            6
+ imaging        | 1988 |            4
+ imaging        | 1989 |            6
+ imaging        | 1990 |           10
+ imaging        | 1991 |            6
+ imaging        | 1992 |            8
+ imaging        | 1993 |           10
+ imaging        | 1994 |            8
+ imaging        | 1995 |            4
+ imaging        | 2001 |            6
+ imaging        | 2008 |            2
+ imaging        | 2009 |            2
+ imaging        | 2010 |            2
+ imaging        | 2011 |            8
+ imaging        | 2012 |            4
+ imaging        | 2013 |            4
+ imaging        | 2014 |            4
+ imaging        | 2015 |            6
+ imaging        | 2016 |           14
+ imaging        | 2017 |           24
+ imaging        | 2018 |           28
+ imaging        | 2019 |           34
+ imaging        | 2020 |           40
+ imaging        | 2021 |           34
+ imaging        | 2022 |           34
+ imaging        | 2023 |           36
+ imaging        | 2024 |           32
+ imaging        | 2025 |           37
+ imaging        | 2026 |           37
+ laboratory     | 1943 |           11
+ laboratory     | 1945 |           11
+ laboratory     | 1948 |           11
+ laboratory     | 1949 |           11
+ laboratory     | 1953 |           15
+ laboratory     | 1955 |           25
+ laboratory     | 1956 |           14
+ laboratory     | 1957 |           21
+ laboratory     | 1958 |           14
+ laboratory     | 1959 |           21
+ laboratory     | 1960 |           67
+ laboratory     | 1961 |           14
+ laboratory     | 1962 |           10
+ laboratory     | 1963 |           83
+ laboratory     | 1965 |           33
+ laboratory     | 1966 |           11
+ laboratory     | 1967 |           68
+ laboratory     | 1968 |           58
+ laboratory     | 1969 |          201
+ laboratory     | 1970 |           28
+ laboratory     | 1971 |           35
+ laboratory     | 1972 |           62
+ laboratory     | 1973 |           11
+ laboratory     | 1974 |           63
+ laboratory     | 1975 |          165
+ laboratory     | 1976 |          208
+ laboratory     | 1977 |          300
+ laboratory     | 1978 |          214
+ laboratory     | 1979 |          431
+ laboratory     | 1980 |          786
+ laboratory     | 1981 |         1392
+ laboratory     | 1982 |         1548
+ laboratory     | 1983 |         2050
+ laboratory     | 1984 |         1604
+ laboratory     | 1985 |         1601
+ laboratory     | 1986 |         1174
+ laboratory     | 1987 |          699
+ laboratory     | 1988 |         1220
+ laboratory     | 1989 |          934
+ laboratory     | 1990 |         1723
+ laboratory     | 1991 |         2069
+ laboratory     | 1992 |         1813
+ laboratory     | 1993 |         1611
+ laboratory     | 1994 |         2321
+ laboratory     | 1995 |         1984
+ laboratory     | 1996 |          782
+ laboratory     | 1997 |         1399
+ laboratory     | 1998 |          998
+ laboratory     | 1999 |          817
+ laboratory     | 2000 |          741
+ laboratory     | 2001 |         1640
+ laboratory     | 2002 |         1125
+ laboratory     | 2003 |         1049
+ laboratory     | 2004 |         1909
+ laboratory     | 2005 |         2393
+ laboratory     | 2006 |         2809
+ laboratory     | 2007 |         2275
+ laboratory     | 2008 |         3454
+ laboratory     | 2009 |         4911
+ laboratory     | 2010 |         4058
+ laboratory     | 2011 |         4963
+ laboratory     | 2012 |         4172
+ laboratory     | 2013 |         4421
+ laboratory     | 2014 |         3855
+ laboratory     | 2015 |         4125
+ laboratory     | 2016 |         6572
+ laboratory     | 2017 |        21300
+ laboratory     | 2018 |        24100
+ laboratory     | 2019 |        29020
+ laboratory     | 2020 |        35477
+ laboratory     | 2021 |        35016
+ laboratory     | 2022 |        28064
+ laboratory     | 2023 |        28835
+ laboratory     | 2024 |        31709
+ laboratory     | 2025 |        30203
+ laboratory     | 2026 |        31152
+ procedure      | 1959 |            3
+ procedure      | 1960 |            1
+ procedure      | 1961 |            2
+ procedure      | 1962 |            1
+ procedure      | 1963 |            1
+ procedure      | 1967 |            1
+ procedure      | 1972 |            2
+ procedure      | 1973 |            1
+ procedure      | 1975 |            1
+ procedure      | 1982 |            1
+ procedure      | 1983 |            1
+ procedure      | 1984 |            1
+ procedure      | 1985 |            1
+ procedure      | 1986 |            4
+ procedure      | 1987 |            2
+ procedure      | 1988 |            1
+ procedure      | 1989 |            1
+ procedure      | 1990 |            3
+ procedure      | 1991 |            1
+ procedure      | 1992 |            1
+ procedure      | 1993 |            1
+ procedure      | 1994 |            2
+ procedure      | 1996 |            1
+ procedure      | 1997 |            1
+ procedure      | 1998 |            2
+ procedure      | 1999 |            8
+ procedure      | 2000 |            8
+ procedure      | 2001 |            9
+ procedure      | 2002 |            9
+ procedure      | 2003 |            5
+ procedure      | 2004 |            5
+ procedure      | 2005 |            2
+ procedure      | 2006 |            3
+ procedure      | 2007 |            7
+ procedure      | 2008 |           11
+ procedure      | 2009 |           15
+ procedure      | 2010 |           15
+ procedure      | 2011 |           23
+ procedure      | 2012 |           24
+ procedure      | 2013 |           34
+ procedure      | 2014 |           26
+ procedure      | 2015 |           23
+ procedure      | 2016 |           28
+ procedure      | 2017 |           37
+ procedure      | 2018 |           33
+ procedure      | 2019 |           39
+ procedure      | 2020 |           26
+ procedure      | 2021 |           35
+ procedure      | 2022 |           33
+ procedure      | 2023 |           34
+ procedure      | 2024 |           34
+ procedure      | 2025 |           36
+ procedure      | 2026 |           42
+ social-history | 1943 |            6
+ social-history | 1944 |            3
+ social-history | 1945 |            9
+ social-history | 1946 |            4
+ social-history | 1947 |            1
+ social-history | 1948 |            1
+ social-history | 1949 |            3
+ social-history | 1950 |            6
+ social-history | 1951 |            2
+ social-history | 1952 |            2
+ social-history | 1953 |            3
+ social-history | 1955 |            1
+ social-history | 1956 |            2
+ social-history | 1957 |            1
+ social-history | 1958 |            1
+ social-history | 1959 |            3
+ social-history | 1960 |            7
+ social-history | 1961 |           14
+ social-history | 1962 |            6
+ social-history | 1963 |            9
+ social-history | 1964 |            2
+ social-history | 1965 |           10
+ social-history | 1966 |            6
+ social-history | 1967 |           10
+ social-history | 1968 |            7
+ social-history | 1969 |            7
+ social-history | 1970 |            5
+ social-history | 1971 |            6
+ social-history | 1972 |            9
+ social-history | 1973 |            7
+ social-history | 1974 |            8
+ social-history | 1975 |           10
+ social-history | 1976 |           15
+ social-history | 1977 |           13
+ social-history | 1978 |            8
+ social-history | 1979 |           13
+ social-history | 1980 |           11
+ social-history | 1981 |           16
+ social-history | 1982 |           16
+ social-history | 1983 |           19
+ social-history | 1984 |           19
+ social-history | 1985 |           22
+ social-history | 1986 |           26
+ social-history | 1987 |           18
+ social-history | 1988 |           25
+ social-history | 1989 |           25
+ social-history | 1990 |           40
+ social-history | 1991 |           44
+ social-history | 1992 |           30
+ social-history | 1993 |           33
+ social-history | 1994 |           43
+ social-history | 1995 |           34
+ social-history | 1996 |           26
+ social-history | 1997 |           29
+ social-history | 1998 |           31
+ social-history | 1999 |           35
+ social-history | 2000 |           41
+ social-history | 2001 |           38
+ social-history | 2002 |           37
+ social-history | 2003 |           37
+ social-history | 2004 |           51
+ social-history | 2005 |           59
+ social-history | 2006 |           65
+ social-history | 2007 |           55
+ social-history | 2008 |           72
+ social-history | 2009 |           94
+ social-history | 2010 |           71
+ social-history | 2011 |          108
+ social-history | 2012 |           88
+ social-history | 2013 |          110
+ social-history | 2014 |           97
+ social-history | 2015 |          114
+ social-history | 2016 |          179
+ social-history | 2017 |         1246
+ social-history | 2018 |         1305
+ social-history | 2019 |         1373
+ social-history | 2020 |         1342
+ social-history | 2021 |         1386
+ social-history | 2022 |         1380
+ social-history | 2023 |         1359
+ social-history | 2024 |         1428
+ social-history | 2025 |         1440
+ social-history | 2026 |         1364
+ survey         | 1953 |           23
+ survey         | 1955 |           22
+ survey         | 1956 |           47
+ survey         | 1957 |           22
+ survey         | 1958 |           23
+ survey         | 1959 |           68
+ survey         | 1960 |           67
+ survey         | 1961 |           93
+ survey         | 1962 |           44
+ survey         | 1963 |          117
+ survey         | 1964 |            1
+ survey         | 1965 |          163
+ survey         | 1966 |            1
+ survey         | 1967 |          117
+ survey         | 1968 |           43
+ survey         | 1969 |           96
+ survey         | 1970 |           47
+ survey         | 1971 |           47
+ survey         | 1972 |            2
+ survey         | 1973 |            1
+ survey         | 1974 |           26
+ survey         | 1975 |           73
+ survey         | 1976 |           93
+ survey         | 1977 |          138
+ survey         | 1978 |          161
+ survey         | 1979 |          276
+ survey         | 1980 |          239
+ survey         | 1981 |          347
+ survey         | 1982 |          353
+ survey         | 1983 |          423
+ survey         | 1984 |          451
+ survey         | 1985 |          525
+ survey         | 1986 |          615
+ survey         | 1987 |          410
+ survey         | 1988 |          597
+ survey         | 1989 |          608
+ survey         | 1990 |          948
+ survey         | 1991 |         1033
+ survey         | 1992 |          708
+ survey         | 1993 |          759
+ survey         | 1994 |         1000
+ survey         | 1995 |          756
+ survey         | 1996 |          545
+ survey         | 1997 |          665
+ survey         | 1998 |          687
+ survey         | 1999 |          738
+ survey         | 2000 |          819
+ survey         | 2001 |          815
+ survey         | 2002 |          764
+ survey         | 2003 |          801
+ survey         | 2004 |         1183
+ survey         | 2005 |         1316
+ survey         | 2006 |         1396
+ survey         | 2007 |         1217
+ survey         | 2008 |         1607
+ survey         | 2009 |         2176
+ survey         | 2010 |         1668
+ survey         | 2011 |         2483
+ survey         | 2012 |         2102
+ survey         | 2013 |         2625
+ survey         | 2014 |         2399
+ survey         | 2015 |         2742
+ survey         | 2016 |         3764
+ survey         | 2017 |        19426
+ survey         | 2018 |        20470
+ survey         | 2019 |        22276
+ survey         | 2020 |        22615
+ survey         | 2021 |        24210
+ survey         | 2022 |        23542
+ survey         | 2023 |        23620
+ survey         | 2024 |        25300
+ survey         | 2025 |        25630
+ survey         | 2026 |        24098
+ therapy        | 1973 |            2
+ therapy        | 1974 |            1
+ therapy        | 1975 |            1
+ therapy        | 1976 |            1
+ therapy        | 1977 |            1
+ therapy        | 1999 |           16
+ therapy        | 2001 |            1
+ therapy        | 2002 |            1
+ therapy        | 2003 |            1
+ therapy        | 2004 |            1
+ therapy        | 2005 |            1
+ therapy        | 2012 |            1
+ therapy        | 2013 |            1
+ therapy        | 2016 |            1
+ therapy        | 2017 |            2
+ therapy        | 2018 |            1
+ therapy        | 2019 |            2
+ therapy        | 2020 |            3
+ therapy        | 2021 |            3
+ therapy        | 2022 |            4
+ therapy        | 2023 |            4
+ therapy        | 2024 |            5
+ therapy        | 2025 |            1
+ therapy        | 2026 |            2
+ vital-signs    | 1943 |           60
+ vital-signs    | 1944 |           30
+ vital-signs    | 1945 |           98
+ vital-signs    | 1946 |           44
+ vital-signs    | 1947 |            9
+ vital-signs    | 1948 |            9
+ vital-signs    | 1949 |           31
+ vital-signs    | 1950 |           61
+ vital-signs    | 1951 |           20
+ vital-signs    | 1952 |           25
+ vital-signs    | 1953 |           32
+ vital-signs    | 1955 |           14
+ vital-signs    | 1956 |           16
+ vital-signs    | 1957 |            8
+ vital-signs    | 1958 |            8
+ vital-signs    | 1959 |           24
+ vital-signs    | 1960 |           64
+ vital-signs    | 1961 |          132
+ vital-signs    | 1962 |           57
+ vital-signs    | 1963 |           92
+ vital-signs    | 1964 |           28
+ vital-signs    | 1965 |           91
+ vital-signs    | 1966 |           71
+ vital-signs    | 1967 |           94
+ vital-signs    | 1968 |           66
+ vital-signs    | 1969 |           67
+ vital-signs    | 1970 |           45
+ vital-signs    | 1971 |           55
+ vital-signs    | 1972 |           87
+ vital-signs    | 1973 |           66
+ vital-signs    | 1974 |           78
+ vital-signs    | 1975 |          101
+ vital-signs    | 1976 |          145
+ vital-signs    | 1977 |          116
+ vital-signs    | 1978 |           68
+ vital-signs    | 1979 |          112
+ vital-signs    | 1980 |          192
+ vital-signs    | 1981 |          360
+ vital-signs    | 1982 |          479
+ vital-signs    | 1983 |          483
+ vital-signs    | 1984 |          407
+ vital-signs    | 1985 |          315
+ vital-signs    | 1986 |          224
+ vital-signs    | 1987 |          257
+ vital-signs    | 1988 |          377
+ vital-signs    | 1989 |          353
+ vital-signs    | 1990 |          515
+ vital-signs    | 1991 |          464
+ vital-signs    | 1992 |          483
+ vital-signs    | 1993 |          500
+ vital-signs    | 1994 |          691
+ vital-signs    | 1995 |          514
+ vital-signs    | 1996 |          427
+ vital-signs    | 1997 |          440
+ vital-signs    | 1998 |          350
+ vital-signs    | 1999 |          276
+ vital-signs    | 2000 |          345
+ vital-signs    | 2001 |          515
+ vital-signs    | 2002 |          533
+ vital-signs    | 2003 |          534
+ vital-signs    | 2004 |          614
+ vital-signs    | 2005 |          589
+ vital-signs    | 2006 |          621
+ vital-signs    | 2007 |          687
+ vital-signs    | 2008 |          858
+ vital-signs    | 2009 |         1148
+ vital-signs    | 2010 |         1348
+ vital-signs    | 2011 |         1473
+ vital-signs    | 2012 |         1618
+ vital-signs    | 2013 |         1533
+ vital-signs    | 2014 |         1349
+ vital-signs    | 2015 |         1388
+ vital-signs    | 2016 |         1951
+ vital-signs    | 2017 |        11236
+ vital-signs    | 2018 |        11949
+ vital-signs    | 2019 |        12728
+ vital-signs    | 2020 |        14151
+ vital-signs    | 2021 |        14407
+ vital-signs    | 2022 |        13406
+ vital-signs    | 2023 |        13066
+ vital-signs    | 2024 |        13696
+ vital-signs    | 2025 |        13348
+ vital-signs    | 2026 |        12639
+                | 2016 |         2871
+                | 2017 |         2895
+                | 2018 |         2916
+                | 2019 |         2943
+                | 2020 |         2952
+                | 2021 |         2967
+                | 2022 |         2973
+                | 2023 |         2988
+                | 2024 |         2988
+                | 2025 |         2997
+                | 2026 |         2859
+(509 rows)
+
+ encounterclass | encounters | top_5pct_encounters | avg_top5_claim_cost | avg_claim_cost 
+----------------+------------+---------------------+---------------------+----------------
+ home           |        334 |                   0 |                     |         652.41
+ inpatient      |       1043 |                 494 |            48800.30 |       23911.66
+ snf            |        178 |                  99 |            22534.68 |       15242.32
+ ambulatory     |      34206 |                2160 |            19498.77 |        2856.66
+ emergency      |       2465 |                 136 |            19029.95 |        2491.60
+ hospice        |        150 |                  89 |            15515.88 |       11649.10
+ outpatient     |       8147 |                 142 |            15281.56 |        1236.41
+ urgentcare     |       2906 |                  10 |            14662.22 |         936.00
+ wellness       |      14155 |                  54 |            14078.05 |         816.79
+ virtual        |        136 |                   2 |            10965.51 |         619.83
+(10 rows)
+
+                                              medication                                               | prescriptions |  total_cost  |  avg_cost   
+-------------------------------------------------------------------------------------------------------+---------------+--------------+-------------
+ Alteplase 100 MG Injection                                                                            |            14 | 206473770.12 | 14748126.44
+ Clopidogrel 75 MG Oral Tablet                                                                         |           146 |   8362223.50 |    57275.50
+ Tacrine 10 MG Oral Capsule                                                                            |             1 |   8263543.75 |  8263543.75
+ NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector                                                    |           119 |   3374807.09 |    28359.72
+ Simvastatin 20 MG Oral Tablet                                                                         |           143 |   3094702.63 |    21641.28
+ 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet                                        |           160 |   2959253.56 |    18495.33
+ Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray                                                             |           166 |   2674365.96 |    16110.64
+ Naproxen sodium 220 MG Oral Tablet                                                                    |           279 |   2126511.24 |     7621.90
+ insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin] |          4347 |   1826750.17 |      420.23
+ Fexofenadine hydrochloride 30 MG Oral Tablet                                                          |            28 |   1730164.25 |    61791.58
+(10 rows)
+

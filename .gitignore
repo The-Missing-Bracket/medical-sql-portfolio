@@ -1,0 +1,8 @@
+# Large / generated artifacts
+synthea/
+sql/01_load_raw.generated.sql
+*.bak
+
+# Local credentials (never commit)
+.env
+pgpass.conf
